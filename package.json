@@ -23,7 +23,7 @@
     "generate-types": "wrangler types"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.11",
+    "@astrojs/cloudflare": "^15.0.0",
     "astro": "^7.5.2",
     "rehype-sanitize": "^6.0.0",
     "rehype-stringify": "^10.0.1",
